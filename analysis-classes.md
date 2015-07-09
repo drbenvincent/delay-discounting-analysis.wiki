@@ -1,7 +1,7 @@
 # Overview of model classes
 A number of analysis classes are provided
 
-_TODO: PROVIDE OVERVIEW HERE_
+**TODO: PROVIDE OVERVIEW HERE**
 
 # modelHierarchical class
 The modelHierarchical class implements the main model presented in the paper. That is is is a hierarchical model of multiple participants drawn from a single group. The magnitude effect is modelled, so the key delay discounting parameters are `m` and `c`. But we also have (potentially nuisance variables) of comparison acuity (`alpha`) and error rate (`eta`). 
