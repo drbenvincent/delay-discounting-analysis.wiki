@@ -10,4 +10,4 @@ Construct a data object by:
 ### loadDataFiles
 Load participant data. `fnames` is a cell array of participant filenames.
 
-    kirbyData.loadDataFiles(fnames);
+    myData.loadDataFiles(fnames);
