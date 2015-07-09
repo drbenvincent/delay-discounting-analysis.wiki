@@ -5,8 +5,8 @@ A number of analysis classes are provided
 
 # modelHierarchical class
 
-## modelHierarchical (class constructor)
-Create an object by:
+## modelHierarchical()
+This is the class constructor. Create an object by:
 
     myAnalysis = modelHierarchical(toolboxPath)
 
