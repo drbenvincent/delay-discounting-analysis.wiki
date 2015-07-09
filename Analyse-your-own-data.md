@@ -41,6 +41,8 @@ It is important to update the cell array to contain the list of filenames you wi
     ...
     'NA-kirby27-DAYS.txt'};
 
+** TODO: automatically import all participant files in the folder data folder. **
+
 ## Create a data object
 We will create a data object using the following lines, again adapted for your purposes
 
