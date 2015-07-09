@@ -5,6 +5,8 @@ A number of analysis classes are provided
 
 # modelHierarchical class
 
+![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/hierarchical.png)
+
 ## modelHierarchical()
 This is the class constructor. Create an object by:
 
