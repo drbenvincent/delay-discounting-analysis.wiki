@@ -24,6 +24,7 @@ Note that the the coding of responses are:
 
 Create a matlab script or function which will coordinate your analyses. [See the example script provided.](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/demo/SCRIPT.m). 
 
+## Update paths
 You will need to update the paths to both the toolbox, such as
 
     toolboxPath = '/Users/myusername/Desktop/delay-discounting-analysis/ddToolbox';
@@ -31,3 +32,11 @@ You will need to update the paths to both the toolbox, such as
 and your project folder
 
     projectPath = '/Users/myusername/Desktop/delay-discounting-analysis/myProjectFolder';
+
+## define which data files to use
+It is important to update the cell array to contain the list of filenames you wish to analyse. So you need to update this code to reflect your files:
+
+    fnames={'AC-kirby27-DAYS.txt',...
+    'CS-kirby27-DAYS.txt',...
+    ...
+    'NA-kirby27-DAYS.txt'};
