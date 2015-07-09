@@ -6,7 +6,7 @@ The easiest way to analyse your own data is to use the example provided in the `
 The `myProjectFolder/output` and `myProjectFolder/figs` start empty and results from the analysis are saved in these folders.
 
 # Data
-The folder `myProjectFolder/data` should contain all your participant data files. This should be a tab-delimited .txt file and each contains the trial data for an individual participant. The format of these participant data files needs to contain 5 columns, with headers, such as...
+The folder `myProjectFolder/data` should contain all your participant data files. This should be a tab-delimited .txt file and each contains the trial data for an individual participant. The format of these participant data files needs to contain 5 columns, with headers `A`, `DA`, `B`, `DB`, `R`. Each row corresponds to one experimental trial.
 
     A	DA	B	DB	R
     80	0	85	157	0
