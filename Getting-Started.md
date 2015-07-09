@@ -1,4 +1,3 @@
-# Getting started
 Getting up and running should be relatively simple. Just follow these steps.
 
 1. Get the code on your local machine. You can do this either by clicking the download .zip button, or by cloning to a local folder. Either way you will now have a folder somewhere on your local machine called `delay-discounting-analysis`.
