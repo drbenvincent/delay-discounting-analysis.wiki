@@ -33,10 +33,30 @@ and your project folder
 
     projectPath = '/Users/myusername/Desktop/delay-discounting-analysis/myProjectFolder';
 
-## define which data files to use
+## Define which data files to use
 It is important to update the cell array to contain the list of filenames you wish to analyse. So you need to update this code to reflect your files:
 
     fnames={'AC-kirby27-DAYS.txt',...
     'CS-kirby27-DAYS.txt',...
     ...
     'NA-kirby27-DAYS.txt'};
+
+## Create a data object
+We will create a data object using the following lines, again adapted for your purposes
+
+    myData = dataClass('myData.txt');
+    myData.loadDataFiles(fnames);
+
+## Create a data analysis object, and run it
+
+First we create a data analysis object
+
+    myModel = modelHierarchical(toolboxPath);
+
+Then we may wish to update some parameters
+    myModel.setMCMCtotalSamples(5000);
+
+Then we will want to conduct the inference and plot the results. 
+
+     myModel.conductInference(myData);
+     myModel.plot(myData)
