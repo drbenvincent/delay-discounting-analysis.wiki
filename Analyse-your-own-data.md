@@ -54,6 +54,7 @@ First we create a data analysis object
     myModel = modelHierarchical(toolboxPath);
 
 Then we may wish to update some parameters
+
     myModel.setMCMCtotalSamples(5000);
 
 Then we will want to conduct the inference and plot the results. 
