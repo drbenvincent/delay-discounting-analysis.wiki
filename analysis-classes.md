@@ -6,6 +6,11 @@ A number of analysis classes are provided
 # modelHierarchical class
 
 ## modelHierarchical (class constructor)
+Create an object by:
+
+    myAnalysis = modelHierarchical(toolboxPath);
+
+where `toolboxPath` is a string defining the path to the toolbox folder
 
 ## plot()
 This runs a number of functions which plots:
