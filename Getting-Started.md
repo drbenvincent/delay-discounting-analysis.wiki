@@ -1,5 +1,3 @@
-Welcome to the delay-discounting-analysis wiki!
-
 # Getting started
 Getting up and running should be relatively simple. Just follow these steps.
 
