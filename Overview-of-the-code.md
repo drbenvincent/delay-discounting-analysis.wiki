@@ -20,4 +20,4 @@ I've implemented the key analysis code using Object Oriented Programming. Classe
 
 * [model, or analysis classes](https://github.com/drbenvincent/delay-discounting-analysis/wiki/analysis-classes). The core one used in the paper is the `modelHierarchical` class.
 
-* the [dataClass class](https://github.com/drbenvincent/delay-discounting-analysis/wiki/dataClass) class
+* the [dataClass](https://github.com/drbenvincent/delay-discounting-analysis/wiki/dataClass) class
