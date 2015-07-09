@@ -6,7 +6,7 @@ The code is arranged in two main folders.
 
 ## ddToolbox
 If you are just using the analysis code to export best-fit parameters in order to analyse in some other software (JAPS, SPSS, etc) then there is no real need to know about this. However if you wish to make modifications or extensions to the code then the key information is:
-* the JAGS models are contained in the `jagsModels' folder
+* the JAGS models are contained in the `jagsModels` folder
 * the classes folder contains a number of classes.
 
 ## demo
