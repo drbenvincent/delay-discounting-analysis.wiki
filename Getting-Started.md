@@ -2,7 +2,11 @@ Getting up and running should be relatively simple. Just follow these steps.
 
 # Install
 
+## Matlab code 
 There are a number of ways you can download the code. The easiest is to [download a .zip file](https://github.com/drbenvincent/delay-discounting-analysis/archive/master.zip) of the repository. Unzip and place the `ddToolbox` folder in some place that you like, perhaps where you keep other Matlab toolboxes.
+
+## JAGS
+You will need to install [JAGS (Just Another Gibbs Sampler)](http://mcmc-jags.sourceforge.net) which conducts the MCMC sampling.
 
 # Run the demo code
 Load Matlab, and navigate to `delay-discounting-analysis/demo`. This is your home project folder. You can replicate the analysis that was presented in the paper by simply executing the script by entering `SCRIPT`. Of course, if you are more curious then you should open up `SCRIPT.m` to see what commands are being used to load data, conduct analyses, and plot outputs.
