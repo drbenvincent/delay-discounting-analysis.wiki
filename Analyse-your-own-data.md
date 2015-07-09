@@ -26,5 +26,6 @@ Create a matlab script or function which will coordinate your analyses. [See the
 
 You will need to update the paths to both the toolbox, such as
    toolboxPath = '/Users/myusername/Desktop/delay-discounting-analysis/ddToolbox';
+
 and your project folder
 projectPath = '/Users/myusername/Desktop/delay-discounting-analysis/myProjectFolder';
