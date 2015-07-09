@@ -20,7 +20,7 @@ Note that the the coding of responses are:
 * participant chooses delayed reward, ie option B, then `R = 1`
 * participant chooses sooner reward, ie option A, then `R = 0`
 
-# create a script file
+# Create a script file
 
 Create a matlab script or function which will coordinate your analyses. [See the example script provided.](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/demo/SCRIPT.m). 
 
