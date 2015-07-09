@@ -12,6 +12,11 @@ The folder `myProjectFolder/data` should contain all your participant data files
     25	0	60	14	1
     11	0	30	7	1
     49	0	60	89	0
+    etc
+
+Note that the the coding of responses are:
+* participant chooses delayed reward, ie option B, then `R = 1`
+* participant chooses sooner reward, ie option A, then `R = 0`
 
 # outputs and figs
 The `myProjectFolder/output` and `myProjectFolder/figs` start empty and results from the analysis are saved in these folders.
