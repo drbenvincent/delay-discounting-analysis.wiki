@@ -20,8 +20,8 @@ I've implemented the key analysis code using Object Oriented Programming. Classe
 
 ## analysis classes
 I've created a number of classes which implement variations upon the core them
-* modelSimple is the base class
-* modelHierarchical is the main analysis class used in the paper.
+* `modelSimple` is the base class
+* `modelHierarchical` is the main analysis class used in the paper.
 * other classes can be ignored for the moment, these are for my experimentation to deal with different analysis situations.
 
 ## dataClass
