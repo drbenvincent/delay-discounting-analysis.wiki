@@ -18,6 +18,11 @@ The `demo` folder provides a template for how to structure a project folder. If 
 # Classes
 I've implemented the key analysis code using Object Oriented Programming. Classes live in the folder `/ddToolbox/classes` and there are two main types.
 
-* [model, or analysis classes](https://github.com/drbenvincent/delay-discounting-analysis/wiki/analysis-classes). The core one used in the paper is the `modelHierarchical` class.
+## analysis classes
+I've created a number of classes which implement variations upon the core them
+* modelSimple is the base class
+* modelHierarchical is the main analysis class used in the paper.
+* other classes can be ignored for the moment, these are for my experimentation to deal with different analysis situations.
 
-* the [dataClass](https://github.com/drbenvincent/delay-discounting-analysis/wiki/dataClass) class
+## dataClass
+The [dataClass](https://github.com/drbenvincent/delay-discounting-analysis/wiki/dataClass) class handles our data. It stores the data and provides a number of useful functions (methods).
