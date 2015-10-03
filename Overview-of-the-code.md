@@ -4,6 +4,8 @@ The code is arranged in two main folders.
 * `/ddToolbox` contains all the analysis code and dependencies.
 * `/demo` is an example project folder. This particular demo contains participant data, and uses the `ddToolbox` code in order to conduct some analysis and plot some results.
 
+All the analysis code lives in `/ddToolbox` and generally will not be changed or updated unless you are an advanced user. You may have multiple research projects with different datasets and so these will be your 'project folders'. These all draw upon the core analysis code in `/ddToolbox`.
+
 ## ddToolbox
 If you are just using the analysis code to export best-fit parameters in order to analyse in some other software (JAPS, SPSS, etc) then there is no real need to know about this. However if you wish to make modifications or extensions to the code then the key information is:
 * the JAGS models are contained in the `jagsModels` folder
