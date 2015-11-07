@@ -20,8 +20,6 @@ The `demo` folder provides a template for how to structure a project folder. If 
 # Classes
 See the very useful [UML class diagram](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/UMLclassdiagram.pdf) to get an overview of the code.
 
-![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/UMLclassdiagram.pdf)
-
 I've implemented the key analysis code using Object Oriented Programming. Classes live in the folder `/ddToolbox/classes` and there are two main types.
 
 ## analysis classes
