@@ -5,4 +5,4 @@ It is very easy to do this. All you do is, when you create your model object, yo
 An example of how to do this has been added to the demo file `SCRIPT.m`.
 
 This uses a different generative model, which is not outlined in the published paper, but which is a straight forward adaptation. 
-![](delay-discounting-analysis/ddToolbox/pics/non-hierarchical.png)
+![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/UMLclassdiagram.pdf)
