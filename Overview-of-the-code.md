@@ -18,15 +18,6 @@ The `demo` folder provides a template for how to structure a project folder. If 
 * the other folders `/figs` and `/output` are created automatically if you do not create them.
 
 # Classes
-See the very useful [UML class diagram](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/UMLdiagram.pdf) to get an overview of the code.
-
 I've implemented the key analysis code using Object Oriented Programming. Classes live in the folder `/ddToolbox/classes` and there are two main types.
 
-## analysis classes
-I've created a number of classes which implement variations upon the core them
-* `modelSimple` is the base class
-* `modelHierarchical` is the main analysis class used in the paper.
-* other classes can be ignored for the moment, these are for my experimentation to deal with different analysis situations.
-
-## dataClass
-The [dataClass](https://github.com/drbenvincent/delay-discounting-analysis/wiki/dataClass) class handles our data. It stores the data and provides a number of useful functions (methods).
+See the very useful [UML class diagram](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/UMLdiagram.pdf) to get an overview of the code.
