@@ -1,10 +1,18 @@
-## ** Work in progress **
+## ** EXPERIMENTAL ** I cannot recommend using this. MCMC chain convergence is problematic.
 
-If you want to avoid group-level inference, then you can use a different model class. This will run a model similar to that presented in the paper, just that there are no group-level parameters. The model infers `m`, `c`, `epsilon`, `alpha` parameters separately for each individual participant. 
+This is a new addition that was not included in the published paper.
 
-It is very easy to do this. All you do is, when you create your model object, you create it as an instance of the `modelSeperate` class rather than the `modelHierarchical` class.
+If you want to avoid group-level inference, then you can use a different model class. This will run a model similar to that presented in the paper, just that there are no group-level parameters, and the priors have to be modified. The model infers `m`, `c`, `epsilon`, `alpha` parameters separately for each individual participant, there is no group-level or hierarchical inference.
 
-An example of how to do this has been added to the demo file `SCRIPT.m`.
+A new model, and corresponding JAGS file, are provided and can be called with code such as:
+```
+sModel = ModelSeperate(toolboxPath, 'JAGS', myData, 'separate');
+sModel.setMCMCtotalSamples(mcmcSamples);
+sModel.setMCMCnumberOfChains(mcmcChains);
+sModel.conductInference();
+sModel.plotMCMCchains()
+sModel.plot()
+```
 
-This uses a different generative model, which is not outlined in the published paper, but which is a straight forward adaptation. **TODO: finish specifying priors**
+The new generative model looks like this...
 ![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/non-hierarchical.png)
