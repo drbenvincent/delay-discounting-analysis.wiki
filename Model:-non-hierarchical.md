@@ -6,7 +6,7 @@ If you want to avoid group-level inference, then you can use a different model c
 
 A new model, and corresponding JAGS file, are provided and can be called with code such as:
 ```
-sModel = ModelSeperate(toolboxPath, 'JAGS', myData, 'separate');
+sModel = ModelSeparate(toolboxPath, 'JAGS', myData, 'separate');
 sModel.setMCMCtotalSamples(mcmcSamples);
 sModel.setMCMCnumberOfChains(mcmcChains);
 sModel.conductInference();
