@@ -1,0 +1,1 @@
+The regular hierarchical model is the one that was presented in the paper.
