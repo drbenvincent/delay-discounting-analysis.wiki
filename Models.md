@@ -20,8 +20,4 @@ While hierarchical inference is very useful and has a number of virtues (discuss
 
 In these cases the hierarchical estimation would act to decrease the chances of finding differences in discounting behaviour between groups because of the 'shrinkage effect' common in hierarchical models. In these cases, it would be ideal to use models which explicitly incorporate the group or condition that participant data comes from. These models might be developed in the future. If you develop them, that would be interesting, please get in touch.
 
-Currently, the most appropriate way to deal with this is to do away with the hierarchical estimation and make independent inferences about each participant. Thus far, we have the following non-hierarchical models available...
-
-### ModelHierarchicalME
-
-### ModelHierarchicalLogK
+Currently, the most appropriate way to deal with this is to do away with the hierarchical estimation and make independent inferences about each participant. See the table above for the non-hierarchical models available so far.
