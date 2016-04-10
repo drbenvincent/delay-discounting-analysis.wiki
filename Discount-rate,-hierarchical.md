@@ -16,3 +16,11 @@ hLogKModel.plot()
 Note: the precise hyperparameter values may need to be updated.
 
 **TODO: GRAPHIC HERE**
+
+## Example output
+This is one of the many plots produced. It shows:
+- the posterior distribution for one participant's discount rate, `P( log(k) | data)`
+- their response data
+- 100 discount functions sampled from the posterior distribution `P( log(k) | data)`
+ 
+![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/logKexample.png)
