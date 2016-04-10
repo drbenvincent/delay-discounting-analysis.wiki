@@ -4,7 +4,7 @@
 * [3. Data vetting][data_vetting]
 * [4. Checking the inference][checking_inference]
 * [5. Changing the priors][changing_priors]
-* Models
+* [Models][models]
   * [Regular hierarchical model][model_hierarchical]
   * [Non-hierarchical][model_separate]
 * [Overview of the code][overview_of_code]
@@ -17,6 +17,7 @@
 [checking_inference]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/4.-Checking-the-inference
 [changing_priors]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/5.-Changing-the-priors
 
+[models]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Models
 [model_hierarchical]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Regular-hierarchical-model
 [model_separate]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Model:-non-hierarchical
 
