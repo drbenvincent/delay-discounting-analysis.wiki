@@ -15,6 +15,7 @@ sModel.plot()
 ```
 
 ## The probabilistic generative model
+Note: the precise hyperparameter values may need to be updated.
 ![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/non-hierarchical.png)
 
 ## ** Warning ** 
