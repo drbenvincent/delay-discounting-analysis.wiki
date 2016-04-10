@@ -15,7 +15,7 @@ sLogKModel.plot()
 ## The probabilistic generative model
 Note: the precise hyperparameter values may need to be updated.
 
-**TODO: GRAPHIC HERE**
+![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/logk-model-sep.png)
 
 ## Example output
 This is one of the many plots produced. It shows:
