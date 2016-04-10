@@ -6,10 +6,11 @@
 * [5. Changing the priors][changing_priors]
 * [Models][models]
   * Magnitude effect estimation
-    * [Regular hierarchical model][model_hierarchical]
-    * [Non-hierarchical][model_separate]
+  * [Regular hierarchical model][model_hierarchical]
+  * [Non-hierarchical][model_separate]
   * Discount rate estimation
-    * [Hierarchical log(k)][model_h_logk]
+  * [Hierarchical log(k)][model_h_logk]
+  * [Non-hierarchical log(k)][model_s_logk]
 * [Overview of the code][overview_of_code]
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
@@ -24,5 +25,5 @@
 [model_hierarchical]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Regular-hierarchical-model
 [model_separate]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Model:-non-hierarchical
 [model_h_logk]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Discount-rate,-hierarchical
-
+[model_s_logk]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Discount-rate,-non-hierarchical
 [overview_of_code]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Overview-of-the-code
