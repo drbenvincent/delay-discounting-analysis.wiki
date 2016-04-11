@@ -1,4 +1,4 @@
-# WORK IN PROGRESS
+# WORK IN PROGRESS - See upcoming release of version 1.3
 
 # Two approaches
 As outlined in the paper, you could take 2 routes (at least) to your research conclusions, see Figure below. See the paper for more details and a worked example.
