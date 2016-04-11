@@ -11,6 +11,7 @@
   * Discount rate estimation
   * [Hierarchical log(k)][model_h_logk]
   * [Non-hierarchical log(k)][model_s_logk]
+* [Hypothesis testing][hypothesisTesting]
 * [Overview of the code][overview_of_code]
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
@@ -26,4 +27,7 @@
 [model_separate]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Model:-non-hierarchical
 [model_h_logk]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Discount-rate,-hierarchical
 [model_s_logk]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Discount-rate,-non-hierarchical
+
+[hypothesisTesting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Hypothesis-Testing
+
 [overview_of_code]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Overview-of-the-code
