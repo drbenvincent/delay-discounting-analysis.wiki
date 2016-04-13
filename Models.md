@@ -1,9 +1,11 @@
 Models developed so far...
 
-|              | Discount rate, log(k) | Magnitude Effect, m, c |
+|              | Discount rate | Magnitude Effect |
 | :---         |     :---:             |         :---:  |
-| **independent participants**  | [ModelSeparateLogK](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Discount-rate,-non-hierarchical) | [ModelSeparateME](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Model:-non-hierarchical) |
-| **hierarchical estimation**   | [ModelHierarchicalLogK](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Discount-rate,-hierarchical)       | [ModelHierarchicalME](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Regular-hierarchical-model)      |
+| **Discounting parameters**  |  `log(k)`  | `(m,c)`  |
+| **Response error parameters**  |  `(alpha, epsilon)`  | `(alpha, epsilon)`  |
+| **Independent participants models**  | [ModelSeparateLogK](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Discount-rate,-non-hierarchical) | [ModelSeparateME](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Model:-non-hierarchical) |
+| **Hierarchical estimation models**   | [ModelHierarchicalLogK](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Discount-rate,-hierarchical)       | [ModelHierarchicalME](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Regular-hierarchical-model)      |
 
 ## Hierarchical models
 
