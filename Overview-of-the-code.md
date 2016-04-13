@@ -1,3 +1,5 @@
+Here is a short bit of information for those who want to try to update or add to the code.
+
 # Files
 
 The code is arranged in two main folders.
@@ -18,6 +20,6 @@ The `demo` folder provides a template for how to structure a project folder. If 
 * the other folders `/figs` and `/output` are created automatically if you do not create them.
 
 # Classes
-I've implemented the key analysis code using Object Oriented Programming. Classes live in the folder `/ddToolbox/classes` and there are two main types.
+Much of the code has been written in an Object Oriented style. I have been learning on the job, but the behind the scenes code is approaching goodness. This OOP approach should hopefully make it easier for me (or others) to add more analysis models.
 
 See the very useful [UML class diagram](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/UMLdiagram.pdf) to get an overview of the code.
