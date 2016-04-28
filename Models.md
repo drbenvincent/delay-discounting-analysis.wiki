@@ -23,3 +23,11 @@ While hierarchical inference is very useful and has a number of virtues (discuss
 In these cases the hierarchical estimation would act to decrease the chances of finding differences in discounting behaviour between groups because of the 'shrinkage effect' common in hierarchical models. In these cases, it would be ideal to use models which explicitly incorporate the group or condition that participant data comes from. These models might be developed in the future. If you develop them, that would be interesting, please get in touch.
 
 Currently, the most appropriate way to deal with this is to do away with the hierarchical estimation and make independent inferences about each participant. See the table above for the non-hierarchical models available so far.
+
+## Shrinkage effect of doing hierarchical estimation.
+The effect of doing hierarchical estimation, can be seen in the figure below. We will always have uncertainty about a participant's true discount rate (seen here with log(k)) but we can improve our estimates when we assume participants are drawn from a population. When we do this, our belief of the group-level discount rate (bottom panel, thick line) acts to 'shrink' our participant-level estimates toward the group mean. 
+
+![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/logk-shrinkage.png)
+
+## When, and how, to use hierarchical inference
+[pending]
