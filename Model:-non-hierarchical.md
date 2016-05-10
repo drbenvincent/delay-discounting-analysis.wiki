@@ -16,7 +16,8 @@ sModel.plot()
 
 ## The probabilistic generative model
 Note: the precise hyperparameter values may need to be updated.
-![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/non-hierarchical.png)
+
+![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/img/non-hierarchical.png)
 
 ## ** Warning ** 
 Be especially careful to check chain convergence with this model. I have found it works fine for some datasets, but has problematic convergence for other datasets. Current ideas are:
