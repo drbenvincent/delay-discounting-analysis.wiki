@@ -15,7 +15,7 @@ sLogKModel.plot()
 ## The probabilistic generative model
 Note: the precise hyperparameter values may need to be updated.
 
-![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/logk-model-sep.png)
+![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/img/logk-model-sep.png)
 
 ## Example output
 This is one of the many plots produced. It shows:
@@ -24,4 +24,4 @@ This is one of the many plots produced. It shows:
 - 100 discount functions sampled from the posterior distribution `P( log(k) | data)` (light grey)
 - a point estimate of the discount rate (thick line)
  
-![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/pics/logKexample.png)
+![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/img/logKexample.png)
