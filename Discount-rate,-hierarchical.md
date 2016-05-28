@@ -26,3 +26,6 @@ This is one of the many plots produced. It shows:
 - a point estimate of the discount rate (thick line)
  
 ![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/img/logKexample.png)
+
+## Warning: priors over log(k)
+This is a new model that was not included in the original paper. The hyperpriors for `logk` were guesstimated, and so if you are using this for proper work, you will want to check these. More information about priors over `logk` will appear in the future.
