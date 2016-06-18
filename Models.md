@@ -10,9 +10,8 @@ Models developed so far...
 
 Alternative models _(currently in experimental phase)_
 
-|                        | Non-parametric                    |
-| :---                   |     :---:                         | 
-| **Discounting params** |  ModelGaussianRandomWalkSimple    |
+- **ModelGaussianRandomWalkSimple:** This model tries to model a discount function as a random walk. We infer indifference points as a function of delay (`DB`) and also infer the 'nuisance' response error parameters (`alpha` and `epsilon`). It is non-parametric in the sense that we don't make assumptions about the parametric form of the discount function (e.g. exponential or hyperbolic, etc).
+
 
 
 ## Hierarchical models
