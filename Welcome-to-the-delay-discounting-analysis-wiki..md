@@ -1,5 +1,3 @@
-# Welcome to the delay-discounting-analysis wiki.
-
 Best place to begin is the [Getting Started](https://github.com/drbenvincent/delay-discounting-analysis/wiki/1.-Getting-Started) page, see the menu on the right.
 
 ## Problems, questions, feature requests
