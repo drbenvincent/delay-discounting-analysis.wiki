@@ -23,15 +23,15 @@ The rest of the arguments are optional key/value pairs
 
 | Key (i.e. variable name  | Values |
 | --- | --- |
-| timeUnits | `'minutes'` or `'hours'` or `'days'` [default] |
-| pointEstimateType | `'mean'` or `'median'` or `'mode'` |
-| sampler | `'jags'` or `'stan'` |
-| shouldPlot | `'yes'` or `'no'`|
-| shouldExportPlots | `'true'` or `'false'` |
-| exportFormats | a cell array of output formats, e.g. `{'png', 'pdf'}` |
-| shouldExportPlots | `'true'` or `'false'` |
-| savePath | a string defining the folder location to save exports in |
-| mcmcParams | a structure (see below) |
+| `'timeUnits'` | `'minutes'` or `'hours'` or `'days'` [default] |
+| `'pointEstimateType'` | `'mean'` or `'median'` or `'mode'` [default] |
+| `'sampler'` | `'jags'` [default] or `'stan'` |
+| `'shouldPlot'` | `'yes'` or `'no'` [default]|
+| `'shouldExportPlots'` | `'true'` [default] or `'false'` |
+| `'exportFormats'` | a cell array of output formats, e.g. `{'png', 'pdf'}` (default is `{'png'}` only) |
+| `'shouldExportPlots'` | `true` or `false` |
+| `'savePath'` | a string defining the folder location to save exports in |
+| `'mcmcParams'` | a structure (see below) |
 
 ## Define MCMC sampling parameters with `mcmcParams`
 You can override the default MCMC sampling parameters by providing a structure in the form of:
