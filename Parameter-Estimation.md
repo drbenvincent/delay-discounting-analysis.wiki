@@ -8,7 +8,7 @@ model = ModelHierarchicalME( Data(datapath, 'files', allFilesInFolder(datapath, 
 The function being called constructs a `Model` object and then proceeds to do parameter estimation. The toolbox provides a number of models to use, and it is important to pick the one appropriate for your data and research question. See the [Models](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Models) page for more information.
 
 ## The `Data` input
-The first input requires a Data object. This can be constructed as follows
+The first input requires a `Data` object. This can be constructed as follows
 
 ```matlab
 Data(datapath, 'files', allFilesInFolder(datapath, 'txt'))
