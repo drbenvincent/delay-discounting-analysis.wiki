@@ -1,4 +1,4 @@
-Before trying to analyse your own data, you should check everything is working ok by running the demo analysis, see the [Getting Started](https://github.com/drbenvincent/delay-discounting-analysis/wiki/1.-Getting-Started) page.
+Before trying to analyse your own data, you should check everything is working ok by running the demo analysis, see the [Getting Started](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Getting-Started) page.
 
 The easiest way to analyse your own data is to use the example provided in the `demo` folder and modify for your own purposes. Below is an overview of how to organise a project to analyse your own data.
 
