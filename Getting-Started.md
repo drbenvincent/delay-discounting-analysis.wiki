@@ -44,7 +44,7 @@ system('git pull')
 ## Install git
 In order for this `delay-discounting-analysis` toolbox to install other github repositories it relies upon, then we need to have [git](https://git-scm.com) installed. Please follow the instructions on this site, but it is doable both by command line instructions or nice auto installer just like any other app.
 
-## Run the demo code
+# Run the demo code
 1. Load Matlab, and set the current directory to `delay-discounting-analysis/demo`. This is your home project folder. 
 2. Run the demo by typing `run_me()` in the command window.
 
