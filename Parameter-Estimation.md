@@ -37,7 +37,6 @@ The rest of the arguments are optional key/value pairs
 | `'savePath'` | a string defining the folder location to save exports in |
 | `'mcmcParams'` | a structure (see below) |
 
-## Define MCMC sampling parameters with `mcmcParams`
 You can override the default MCMC sampling parameters by providing a structure in the form of:
 ```matlab
 struct('nsamples', 10^5,...
