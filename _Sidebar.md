@@ -1,9 +1,10 @@
 * [Home][home]
-* [1. Getting Started][getting_started]
-* [2. Analysing your own data][analysing_own_data]
-* [3. Data vetting][data_vetting]
-* [4. Checking the inference][checking_inference]
-* [5. Changing the priors][changing_priors]
+* [Getting Started][getting_started]
+* [Analysing your own data][analysing_own_data]
+* [Parameter estimation options][parameter_estimation]
+* [Data vetting][data_vetting]
+* [Checking the inference][checking_inference]
+* [Changing the priors][changing_priors]
 * [Models][models]
   * Magnitude effect estimation
   * [Regular hierarchical model][model_hierarchical]
@@ -18,6 +19,7 @@
 
 [getting_started]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/1.-Getting-Started
 [analysing_own_data]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/2.-Analyse-your-own-data
+[parameter_estimation]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Parameter-Estimation
 [data_vetting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/3.-Data-vetting
 [checking_inference]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/4.-Checking-the-inference
 [changing_priors]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/5.-Changing-the-priors
