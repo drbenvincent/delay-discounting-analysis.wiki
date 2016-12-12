@@ -1,0 +1,36 @@
+Just in case you run into problems, here are some more detailed install instructions.
+
+## Install JAGS
+You will need to install [JAGS (Just Another Gibbs Sampler)](http://mcmc-jags.sourceforge.net) which conducts the MCMC sampling. JAGS was written by [Martyn Plummer](http://martynplummer.wordpress.com). If you are installing on a Mac, then you may need to temporarily change your security preferences. Go to `System Preferences > Security & Privacy`. Then make sure the lock symbol is unlocked and change the setting to `Allow apps downloaded from: anywhere`. Once you have installed JAGS then you can return this setting to what you want.
+
+**Possible PC-based error:** If you get an error along the lines of `jags not being a recognised command` then it might be worth following the advice below (provided by Sathya Narayana Sharma) before taking this up with the [JAGS forum](https://sourceforge.net/projects/mcmc-jags/)
+
+> Go to Control Panel> System and Security> System. Select Advanced System Settings from the left panel. On the 'Advanced' tab, click Environment Variables. Under System Variables, select 'Path' and click Edit. Add the path to JAGS in the Variable Value (eg. C:\Program Files\JAGS\JAGS-4.2.0\x64\bin). Do this after putting a semicolon to separate this path from the last path existing in that section.
+
+## Install STAN
+In order to use [STAN](http://mc-stan.org) to conduct inference, it is necessary to do a bit of installation. 
+- [MatlabStan](https://github.com/brian-lau/MatlabStan) - this is automatically installed by the toolbox.
+- [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) - this is automatically installed by the toolbox.
+- [CmdStan](http://mc-stan.org/interfaces/cmdstan.html) - you will need to download AND build this. Don't forget the second step. It's detailed in the manual, but I missed it the first time.
+
+**You will also need to locate the file `stan_home.m` (in the `matlabStan` package) and set the path in that file to the location that you placed CmdStan.**
+
+## Install this `delay-discounting-analysis` toolbox
+
+
+**Programmatically:** You can also install programmatically. I recommend doing this as it is then easier to update to new versions with one simple command. First navigate to the folder where you wish to install the toolbox, and in Matlab, type:
+
+```matlab
+system('git clone --depth=1 https://github.com/drbenvincent/delay-discounting-analysis.git')
+```
+
+And if you want to update as new commits are made (and version released), you can type this, again into Matlab
+
+```matlab
+system('git pull')
+```
+
+**Old school, manual way:** You can just download a `.zip` file from the [latest release page](https://github.com/drbenvincent/delay-discounting-analysis/releases) of the repository. Unzip and place the `ddToolbox` folder in some place that you like, perhaps where you keep other Matlab toolboxes.
+
+## Install git
+In order for this `delay-discounting-analysis` toolbox to install other github repositories it relies upon, then we need to have [git](https://git-scm.com) installed. Please follow the instructions on this site, but it is doable both by command line instructions or nice auto installer just like any other app.
