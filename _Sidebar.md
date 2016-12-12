@@ -1,5 +1,6 @@
 * [Home][home]
 * [Getting Started][getting_started]
+  * [installation troubleshooting][install_troubleshooting]
 * [Analysing your own data][analysing_own_data]
 * [Parameter estimation options][parameter_estimation]
 * [Data vetting][data_vetting]
@@ -18,6 +19,7 @@
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
 
 [getting_started]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Getting-Started
+[install_troubleshooting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Detailed-install-instructions
 [analysing_own_data]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Analyse-your-own-data
 [parameter_estimation]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Parameter-Estimation
 [data_vetting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Data-vetting
