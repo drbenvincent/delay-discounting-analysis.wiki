@@ -14,7 +14,6 @@
   * [Hierarchical log(k)][model_h_logk]
   * [Non-hierarchical log(k)][model_s_logk]
 * [Hypothesis testing][hypothesisTesting]
-* [Overview of the code][overview_of_code]
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
 
