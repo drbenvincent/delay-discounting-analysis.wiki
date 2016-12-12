@@ -17,12 +17,12 @@
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
 
-[getting_started]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/1.-Getting-Started
-[analysing_own_data]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/2.-Analyse-your-own-data
+[getting_started]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Getting-Started
+[analysing_own_data]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Analyse-your-own-data
 [parameter_estimation]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Parameter-Estimation
-[data_vetting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/3.-Data-vetting
-[checking_inference]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/4.-Checking-the-inference
-[changing_priors]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/5.-Changing-the-priors
+[data_vetting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Data-vetting
+[checking_inference]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Checking-the-inference
+[changing_priors]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Changing-the-priors
 
 [models]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Models
 [model_hierarchical]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Regular-hierarchical-model
