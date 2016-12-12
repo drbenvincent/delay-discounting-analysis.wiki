@@ -1,14 +1,12 @@
 The main aim of this analysis toolbox is to make inferences about a participant's discounting behaviour. These inferences are captured by our posterior distributions over model parameters. However, these distributions only have a meaningful interpretation if the model is a reasonable explanation of how a participant is actually responding. Therefore we may need to exclude some data if the model used is a very poor fit to the data. 
 
-# New advice (version 1.3 onwards)
-
-As of version 1.3, we can quantitatively assess the model goodness of fit, and use this as a basis for excluding participants. Two measures are calculated.
+As of version 1.3, we can quantitatively assess the model goodness of fit, and use this as a basis for excluding participants. Two measures are calculated:
 
 * **Percent responses predicted.** This is the most straight forward to interpret. We report the proportion of responses that the model can accurately predict, and this metric has a distribution (corresponding to number of MCMC samples obtained).
 * **Goodness of fit score.** We calculate the log ratio of the probability of the data under the model vs a control model. This also has a distribution as above, and scores. Distributions should be above 0, otherwise the data is equally (or more) consistent with the control model (random response on each trial).
 
 Currently, I am recommending the following exclusion criterion:
-> Exclude a dataset (or participant) if the distribution of 'Percent responses predicted' overlaps with 0.5.
+> Exclude a datafile (or participant) if the distribution of 'Percent responses predicted' overlaps with 0.5.
 
 This amounts to saying, if we do _not_ believe that the model can predict the responses in an experiment session greater than a control model (random responding), then we have no faith that the parameter estimates carry any meaning, and will therefore exclude this data file. 
 
