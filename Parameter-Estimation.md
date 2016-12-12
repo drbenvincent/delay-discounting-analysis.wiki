@@ -13,15 +13,19 @@ The first input requires a `Data` object. This can be constructed as follows
 ```matlab
 Data(datapath, 'files', allFilesInFolder(datapath, 'txt'))
 ````
-which takes a key value pair of `files` and a cell array of strings, each string corresponding to the filename of a data file. Here, I use a helper function `allFilesInFolder()` which outputs a cell array of strings, namely all of the `.txt` files in the specified `datapath`.
+The first argument must be a string, specifying the location of data files. We also need one key/value pair:
 
-You can manually specify your own cell array of filenames, or you can call your own custom utility function, as long as the input is a cell array of strings.
+| Key  | Values |
+| --- | --- |
+| `'files'` | must be a cell array of strings |
+
+the input can either be a manually specified cell array of strings, or the output of a utility function that yields a cell array of strings. Here, I use a helper function `allFilesInFolder()` which outputs a cell array of strings, namely all of the `.txt` files in the specified `datapath`. You can feel free to write your own utility function, as long as the input is a cell array of strings, it should work.
 
 ## Optional key/value pairs
 
 The rest of the arguments are optional key/value pairs
 
-| Key (i.e. variable name  | Values |
+| Key  | Values |
 | --- | --- |
 | `'timeUnits'` | `'minutes'` or `'hours'` or `'days'` [default] |
 | `'pointEstimateType'` | `'mean'` or `'median'` or `'mode'` [default] |
