@@ -2,7 +2,7 @@
 
 Before analysing your own data, you must follow the steps here to make sure that everything is installed and working properly. Installation is pretty simple. The main steps are:
 
-1. Install [JAGS (Just Another Gibbs Sampler)](http://mcmc-jags.sourceforge.net) and/or [STAN](http://mc-stan.org). STAN setup requires more attention, see below.
+1. Install [JAGS (Just Another Gibbs Sampler)](http://mcmc-jags.sourceforge.net) and/or [STAN](http://mc-stan.org). STAN setup requires more attention.
 2. Install [git](https://git-scm.com) if you do not already have it installed.
 3. Download the `delay-discounting-analysis` Matlab toolbox code.
 4. Run the demo. Set the Matlab path to the `demo` subfolder of wherever you installed `delay-discounting-analysis`, and run `run_me()` in the command window.
