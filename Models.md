@@ -56,11 +56,16 @@ The effect of doing hierarchical estimation, can be seen in the figure below. We
 ## Summary
 Hopefully the descriptions above are clear. But another way of thinking about the difference between the separate, mixed, and hierarchical terminology that I'm using is in terms of what parameters have hyper-priors which impose shrinkage to the group mean.
 
+### Hyperbolic discounting
 |  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
 | :---         |     :---:             |         :---:  |  :---:  |
 | `separateLogK`  |  -  | `logk`, `alpha`, `epsilon`  | - |
 | `mixedLogK`   |  -  | `logk`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
 | `hierarchicalLogK`  |  -  | `logk`, `alpha`, `epsilon`  | `logk`, `alpha`, `epsilon` |
+
+### Hyperbolic discounting, with magnitude effect
+|  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
+| :---         |     :---:             |         :---:  |  :---:  |
 | `separateME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | - |
 | `mixedME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
 | `hierarchicalME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | `m`, `c`, `alpha`, `epsilon` (model focussed upon in the paper) |
