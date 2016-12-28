@@ -29,6 +29,8 @@ Placing a hyper-prior on a parameter will:
 1. allow you to make inferences about group-level effects. This is useful if you want to compare two conditions etc.
 2. cause shrinkage, which is a desirable thing for multi-level modelling (see below).
 
+_You will need to decide, based upon your research question and experiment design, whether you want to use hyper-priors (ie have group shrinkage) on all, some or none of the model's parameters._
+
 ## Should you use fully hierarchical models?
 If your dataset consists of one homogenous group, then you can use these 'hierarchical' models that have hyperpriors on all parameters.
 
