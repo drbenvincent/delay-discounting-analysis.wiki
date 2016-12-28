@@ -29,7 +29,7 @@ The rest of the arguments are optional key/value pairs
 | --- | --- |
 | `'timeUnits'` | `'minutes'` or `'hours'` or `'days'` [default] |
 | `'pointEstimateType'` | `'mean'` or `'median'` or `'mode'` [default] |
-| `'sampler'` | `'jags'` [default] or `'stan'` |
+| `'sampler'` | `'jags'` [default] or `'stan'` NOTE: stan models are in beta|
 | `'shouldPlot'` | `'yes'` or `'no'` [default]|
 | `'shouldExportPlots'` | `'true'` [default] or `'false'` |
 | `'exportFormats'` | a cell array of output formats, e.g. `{'png', 'pdf'}` (default is `{'png'}` only) |
