@@ -5,9 +5,9 @@
 * [Parameter estimation options][parameter_estimation]
 * [Data vetting][data_vetting]
 * [Checking the inference][checking_inference]
-* [Changing the priors][changing_priors]
 * [Models][models]
 * [Hyperpriors][shrinkage]
+* [Changing the priors][changing_priors]
 * [Hypothesis testing][hypothesisTesting]
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
