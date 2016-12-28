@@ -1,6 +1,6 @@
 * [Home][home]
 * [Getting Started][getting_started]
-  * [installation troubleshooting][install_troubleshooting]
+  * [troubleshooting][install_troubleshooting]
 * [Analysing your own data][analysing_own_data]
 * [Parameter estimation options][parameter_estimation]
 * [Data vetting][data_vetting]
