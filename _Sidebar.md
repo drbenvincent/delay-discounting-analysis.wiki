@@ -7,6 +7,7 @@
 * [Checking the inference][checking_inference]
 * [Changing the priors][changing_priors]
 * [Models][models]
+* [Hyperpriors][shrinkage]
 * [Hypothesis testing][hypothesisTesting]
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
@@ -20,7 +21,7 @@
 [changing_priors]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Changing-the-priors
 
 [models]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Models
-
+[shrinkage]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Hyper-priors-and-shrinkage
 [hypothesisTesting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Hypothesis-Testing
 
 [overview_of_code]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Overview-of-the-code
