@@ -1,5 +1,3 @@
-# Overview of models
-
 ## Exponential discounting
 |  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
 | :---         |     :---:             |         :---:  |  :---:  |
