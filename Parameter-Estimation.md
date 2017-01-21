@@ -1,7 +1,8 @@
-You can provide a number of options when conducting parameter estimation. An example call (using default parameters) would be like this:
+When initiating model parameter estimation, there is only one required input, which is the a data. So you can get up and running very quickly with a simple call like this...
 
 ```matlab
-model = ModelHierarchicalME( Data(datapath, 'files', allFilesInFolder(datapath, 'txt')) );
+myData = Data(datapath, 'files', allFilesInFolder(datapath, 'txt'));
+model = ModelHierarchicalME(myData);
 ````
 
 ## The model being used
