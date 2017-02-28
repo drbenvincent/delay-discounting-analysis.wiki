@@ -32,6 +32,11 @@ Note that the the coding of responses are:
 * participant chooses delayed reward, ie option B, then `R = 1`
 * participant chooses sooner reward, ie option A, then `R = 0`
 
+# Import other information about your experiment
+While this toolbox focusses upon the analysis of discounting tests, these often exist within the context of a larger experiment. For example, each discounting file you have may correspond to a participant, within a particular condition, and you may have various other measures such as age, sex, or any number of other experimental measures. It is possible to import a spreadsheet of data for your experiment, which will make your analysis workflow much easier. If you opt to do this, the toolbox will export a new spreadsheet (`.csv` file) with the various discounting and posterior predictive information added. This file can then be imported directly into a stats package such as [JASP](https://jasp-stats.org).
+
+How to do this? When you create your `Data` object, you can pass in either a Matlab `Table` which you've created yourself, or you can pass in a path + filename to a `.csv` spreadsheet of experiment variables. See [#181](https://github.com/drbenvincent/delay-discounting-analysis/issues/181) for more information. I hope to add more information and a worked example on the wiki soon. Do feel free to get in touch if more guidance is needed here.
+
 # Create an analysis 'script'
 
 Copy `run_me.m` from the `demo` folder into `myProjectFolder`. This will be your main Matlab script to run the your analysis. Make sure you read the comments and instructions in the file, for example you will need to update the paths to data etc.
