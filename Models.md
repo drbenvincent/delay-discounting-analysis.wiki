@@ -1,23 +1,32 @@
 ## Exponential discounting
 |  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
 | :---         |     :---:             |         :---:  |  :---:  |
-| `separateExp1`  |  -  | `k`, `alpha`, `epsilon`  | - |
-| `mixedExp1`   |  -  | `k`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
-| `hierarchicalExp1`  |  -  | `k`, `alpha`, `epsilon`  | `k`, `alpha`, `epsilon` |
+| `ModelSeparateExp1`  |  -  | `k`, `alpha`, `epsilon`  | - |
+| `ModelMixedExp1`   |  -  | `k`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
+| `ModelHierarchicalExp1`  |  -  | `k`, `alpha`, `epsilon`  | `k`, `alpha`, `epsilon` |
 
 ## Hyperbolic discounting
 |  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
 | :---         |     :---:             |         :---:  |  :---:  |
-| `separateLogK`  |  -  | `logk`, `alpha`, `epsilon`  | - |
-| `mixedLogK`   |  -  | `logk`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
-| `hierarchicalLogK`  |  -  | `logk`, `alpha`, `epsilon`  | `logk`, `alpha`, `epsilon` |
+| `ModelSeparateLogK`  |  -  | `logk`, `alpha`, `epsilon`  | - |
+| `ModelMixedLogK`   |  -  | `logk`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
+| `ModelHierarchicalLogK`  |  -  | `logk`, `alpha`, `epsilon`  | `logk`, `alpha`, `epsilon` |
 
 ## Hyperbolic discounting, with magnitude effect
 |  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
 | :---         |     :---:             |         :---:  |  :---:  |
-| `separateME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | - |
-| `mixedME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
-| `hierarchicalME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | `m`, `c`, `alpha`, `epsilon` (model focussed upon in the paper) |
+| `ModelSeparateME `  |  -  | `m`, `c`, `alpha`, `epsilon`  | - |
+| `ModelMixedME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
+| `ModelHierarchicalME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | `m`, `c`, `alpha`, `epsilon` (model focussed upon in the paper) |
+
+## Hyperboloid
+Hyperboloid discounting, of the form `1/[(1+kD)^S]`. This is equivalent to exponential discounting of subjective time (according to Webber's Law).
+
+|  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
+| :---         |     :---:             |         :---:  |  :---:  |
+| `ModelSeparateHyperboloid `  |  -  | `logk`, `S`, `alpha`, `epsilon`  | - |
+| `ModelMixedHyperboloid `  |  -  | `logk `, `S`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
+| `ModelHierarchicalHyperboloid `  |  -  | `logk `, `S`, `alpha`, `epsilon`  | `logk `, `S`, `alpha`, `epsilon`|
 
 # Hyper-priors and group-level estimation
 The published paper presented the [ModelHierarchicalME](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Regular-hierarchical-model) model, which estimates the magnitude effect, and uses hierarchical Bayesian inference (on all parameters) to make estimates about group-level discounting behaviour.
@@ -49,4 +58,3 @@ While hierarchical inference is very useful and has a number of virtues (discuss
 In these cases the hierarchical estimation would act to decrease the chances of finding differences in discounting behaviour between groups because of the 'shrinkage effect' common in hierarchical models. In these cases, it would be ideal to use models which explicitly incorporate the group or condition that participant data comes from. These models might be developed in the future. If you develop them, that would be interesting, please get in touch.
 
 Currently, the most appropriate way to deal with this is to do away with the hierarchical estimation and make independent inferences about each participant. See the table above for the non-hierarchical models available so far.
-
