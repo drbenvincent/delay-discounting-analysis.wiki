@@ -3,34 +3,11 @@ Before trying to analyse your own data, you should check everything is working o
 The easiest way to analyse your own data is to use the example provided in the `demo` folder and modify for your own purposes. Below is an overview of how to organise a project to analyse your own data.
 
 * Create a project folder for example `myProjectFolder`.
-* Ensure that it has the following subdirectories: `data`, `output`, `figs`.
+Ensure that it has the following subdirectories: 
+* `data`. See the [Store raw data](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Store-raw-data) how to.
+* `output`. Various outputs and figures will be stored in this folder.
 
 The `myProjectFolder/output` and `myProjectFolder/figs` start empty and results from the analysis are saved in these folders.
-
-# Data
-The folder `myProjectFolder/data` should contain all your participant data files, although you can have a folder of data anywhere you like. Eeach data file should be a tab-delimited `.txt` file containing the trial data for an individual participant. The format of these participant data files needs to contain 5 columns, with headers `A`, `DA`, `B`, `DB`, `R`. Each row corresponds to one experimental trial.
-
-    A	DA	B	DB	R
-    80	0	85	157	0
-    34	0	50	30	1
-    25	0	60	14	1
-    11	0	30	7	1
-    49	0	60	89	0
-    etc
-
-Optionally, we can add columns for the probability of obtaining the reward, such as
-
-    A	DA	PA      B	DB	PB    R
-    80	0	1       85	157	1     0
-    34	0	1       50	30	1     1
-    25	0	1       60	14	1     1
-    11	0	1       30	7	1     1
-    49	0	1       60	89	1     0
-    etc
-
-Note that the the coding of responses are:
-* participant chooses delayed reward, ie option B, then `R = 1`
-* participant chooses sooner reward, ie option A, then `R = 0`
 
 # Import other information about your experiment
 While this toolbox focusses upon the analysis of discounting tests, these often exist within the context of a larger experiment. For example, each discounting file you have may correspond to a participant, within a particular condition, and you may have various other measures such as age, sex, or any number of other experimental measures. It is possible to import a spreadsheet of data for your experiment, which will make your analysis workflow much easier. If you opt to do this, the toolbox will export a new spreadsheet (`.csv` file) with the various discounting and posterior predictive information added. This file can then be imported directly into a stats package such as [JASP](https://jasp-stats.org).
