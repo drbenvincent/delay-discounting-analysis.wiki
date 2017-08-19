@@ -1,3 +1,5 @@
+# Discount functions available
+
 ## Exponential discounting
 |  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
 | :---         |     :---:             |         :---:  |  :---:  |
@@ -27,6 +29,15 @@ Hyperboloid discounting, of the form `1/[(1+kD)^S]`. This is equivalent to expon
 | `ModelSeparateHyperboloid `  |  -  | `logk`, `S`, `alpha`, `epsilon`  | - |
 | `ModelMixedHyperboloid `  |  -  | `logk `, `S`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
 | `ModelHierarchicalHyperboloid `  |  -  | `logk `, `S`, `alpha`, `epsilon`  | `logk `, `S`, `alpha`, `epsilon`|
+
+## Beta-Delta
+The discount factor is `beta*delta^D`, see (Laibson, 1997). 
+
+|  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
+| :---         |     :---:             |         :---:  |  :---:  |
+| `ModelSeparateBetaDelta`  |  -  | `beta`, `delta`, `alpha`, `epsilon`  | - |
+| `ModelMixedBetaDelta`  |  -  | `beta `, `delta`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
+| `ModelHierarchicalBetaDelta`  |  -  | `beta `, `delta`, `alpha`, `epsilon`  | `beta`, `delta`, `alpha`, `epsilon`|
 
 # Hyper-priors and group-level estimation
 The published paper presented the [ModelHierarchicalME](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Regular-hierarchical-model) model, which estimates the magnitude effect, and uses hierarchical Bayesian inference (on all parameters) to make estimates about group-level discounting behaviour.
