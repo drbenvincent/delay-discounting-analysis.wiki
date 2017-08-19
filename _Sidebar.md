@@ -1,5 +1,7 @@
 * [Home][home]
-* [Getting Started][getting_started]
+
+**Tutorials**
+* [Run the demo code][run_demo_code]
   
 **How to**
 * [Install the toolbox][install]
@@ -19,7 +21,7 @@
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
 
-[getting_started]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Getting-Started
+[run_demo_code]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Running-the-demo-code
 [install]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Install-the-toolbox
 [analysing_own_data]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Analyse-your-own-data
 [parameter_estimation]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Parameter-Estimation
