@@ -5,7 +5,6 @@
   
 **How to**
 * [Install the toolbox][install]
-* [Decide on level of parameter pooling][level_of_pooling]
 * [Changing the priors][changing_priors]
 * [Conduct inference][analysing_own_data]
 * [Checking the inference][checking_inference]
@@ -16,7 +15,8 @@
 * [Parameter estimation options][parameter_estimation]
 
 **Discussion**
-* [Hyperpriors][shrinkage]
+* [Hyperpriors / parameter pooling][shrinkage]
+* [Level of parameter pooling][level_of_pooling]
 * [Hypothesis testing][hypothesisTesting]
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
