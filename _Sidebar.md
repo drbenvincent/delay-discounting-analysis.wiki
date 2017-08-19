@@ -1,8 +1,8 @@
 * [Home][home]
 * [Getting Started][getting_started]
-  * [troubleshooting][install_troubleshooting]
-
+  
 **How to**
+* [Install the toolbox][install_troubleshooting]
 * [Data vetting][data_vetting]
 * [Decide on level of parameter pooling][level_of_pooling]
 * [Changing the priors][changing_priors]
