@@ -1,5 +1,3 @@
-# Discount functions available
-
 Note that `Separate`, `Mixed` and `Hierarchical` refers to the level of parameter pooling (hierarchical inference). See the page [Decide on level of parameter pooling](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Decide-on-level-of-hierarchical-inference) for more information on this.
 
 ## Exponential discounting
