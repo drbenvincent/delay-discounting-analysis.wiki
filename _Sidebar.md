@@ -1,19 +1,21 @@
 * [Home][home]
 * [Getting Started][getting_started]
   * [troubleshooting][install_troubleshooting]
-* [Analysing your own data][analysing_own_data]
-* [Parameter estimation options][parameter_estimation]
-* [Data vetting][data_vetting]
-* [Checking the inference][checking_inference]
-* [Hyperpriors][shrinkage]
-* [Changing the priors][changing_priors]
-* [Hypothesis testing][hypothesisTesting]
 
 **How to**
+* [Data vetting][data_vetting]
 * [Decide on level of parameter pooling][level_of_pooling]
+* [Changing the priors][changing_priors]
+* [Conduct inference][analysing_own_data]
+* [Checking the inference][checking_inference]
 
 **Reference**
 * [Discount functions available][models]
+* [Parameter estimation options][parameter_estimation]
+
+**Discussion**
+* [Hyperpriors][shrinkage]
+* [Hypothesis testing][hypothesisTesting]
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
 
