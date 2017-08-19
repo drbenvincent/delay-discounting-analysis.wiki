@@ -26,6 +26,9 @@ In order to use [STAN](http://mc-stan.org) to conduct inference, it is necessary
 
 **You will also need to locate the file `stan_home.m` (in the `matlabStan` package) and set the path in that file to the location that you placed CmdStan.**
 
+## git
+In order for this `delay-discounting-analysis` toolbox to install other github repositories it relies upon, then we need to have [git](https://git-scm.com) installed. Please follow the instructions on this site, but it is doable both by command line instructions or nice auto installer just like any other app.
+
 ## This `delay-discounting-analysis` toolbox
 
 **Programmatically:** You can also install programmatically. I recommend doing this as it is then easier to update to new versions with one simple command. First navigate to the folder where you wish to install the toolbox, and in Matlab, type:
@@ -41,6 +44,3 @@ system('git pull')
 ```
 
 **Old school, manual way:** You can just download a `.zip` file from the [latest release page](https://github.com/drbenvincent/delay-discounting-analysis/releases) of the repository. Unzip and place the `ddToolbox` folder in some place that you like, perhaps where you keep other Matlab toolboxes.
-
-## git
-In order for this `delay-discounting-analysis` toolbox to install other github repositories it relies upon, then we need to have [git](https://git-scm.com) installed. Please follow the instructions on this site, but it is doable both by command line instructions or nice auto installer just like any other app.
