@@ -1,4 +1,3 @@
-# Run the demo code
 1. Load Matlab, and set the current directory to `delay-discounting-analysis/demo`. This is your home project folder. 
 2. Run the demo by typing `run_me()` in the command window.
 
