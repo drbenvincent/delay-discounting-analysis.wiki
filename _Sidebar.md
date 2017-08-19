@@ -8,7 +8,8 @@
 * [Hyperpriors][shrinkage]
 * [Changing the priors][changing_priors]
 * [Hypothesis testing][hypothesisTesting]
-Reference
+
+**Reference**
 * [Discount functions available][models]
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
