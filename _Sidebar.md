@@ -3,11 +3,11 @@
   
 **How to**
 * [Install the toolbox][install]
-* [Data vetting][data_vetting]
 * [Decide on level of parameter pooling][level_of_pooling]
 * [Changing the priors][changing_priors]
 * [Conduct inference][analysing_own_data]
 * [Checking the inference][checking_inference]
+* [Data vetting][data_vetting]
 
 **Reference**
 * [Discount functions available][models]
