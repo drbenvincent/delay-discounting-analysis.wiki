@@ -36,3 +36,5 @@ Column names mean:
 Note that the the coding of responses are:
 * participant chooses delayed reward, ie option B, then `R = 1`
 * participant chooses sooner reward, ie option A, then `R = 0`
+
+The ordering of the columns should not matter, as the data is extracted using the column header name (i.e. first row of the file).
