@@ -5,6 +5,7 @@
   
 **How to**
 * [Install the toolbox][install]
+* [Store raw data][raw_data]
 * [Changing the priors][changing_priors]
 * [Conduct inference][analysing_own_data]
 * [Checking the inference][checking_inference]
@@ -23,6 +24,7 @@
 
 [run_demo_code]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Running-the-demo-code
 [install]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Install-the-toolbox
+[raw_data]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Store-raw-data
 [analysing_own_data]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Analyse-your-own-data
 [parameter_estimation]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Parameter-Estimation
 [data_vetting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Data-vetting
