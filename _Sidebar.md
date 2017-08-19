@@ -2,7 +2,7 @@
 * [Getting Started][getting_started]
   
 **How to**
-* [Install the toolbox][install_troubleshooting]
+* [Install the toolbox][install]
 * [Data vetting][data_vetting]
 * [Decide on level of parameter pooling][level_of_pooling]
 * [Changing the priors][changing_priors]
@@ -20,7 +20,7 @@
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
 
 [getting_started]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Getting-Started
-[install_troubleshooting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Detailed-install-instructions
+[install]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Install-the-toolbox
 [analysing_own_data]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Analyse-your-own-data
 [parameter_estimation]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Parameter-Estimation
 [data_vetting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Data-vetting
