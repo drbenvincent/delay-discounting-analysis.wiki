@@ -9,6 +9,9 @@
 * [Changing the priors][changing_priors]
 * [Hypothesis testing][hypothesisTesting]
 
+**How to**
+* [Decide on level of parameter pooling][level_of_pooling]
+
 **Reference**
 * [Discount functions available][models]
 
@@ -21,6 +24,8 @@
 [data_vetting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Data-vetting
 [checking_inference]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Checking-the-inference
 [changing_priors]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Changing-the-priors
+
+[level_of_pooling]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Decide-on-level-of-hierarchical-inference
 
 [models]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Models
 [shrinkage]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Hyper-priors-and-shrinkage
