@@ -30,6 +30,13 @@ myExpModel = ModelHierarchicalExp1(myDataObject,....
     'exportFormats', {'png', 'pdf'});
 ```
 
+## Turn exporting off
+If for whatever reason you don't want to export any figures, you switch the `shouldExportPlots` option to `false`, for example:
+
+```matlab
+myExpModel = ModelHierarchicalExp1(myDataObject,....
+    'shouldExportPlots', 'false');
+```
 
 ***
 
