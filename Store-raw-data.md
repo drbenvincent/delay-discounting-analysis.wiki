@@ -1,5 +1,5 @@
 # Location of raw data files
-The folder `myProjectFolder/data` should contain all your participant data files, although you can have a folder of data anywhere you like. At the moment it is easier to import data from raw data files that are all in the same folder.
+At the moment it is best to keep all your raw discounting data files in one folder. If you have a repeated measures situation where you might have the same participant who underwent multiple conditions, it's best to organise that using an appropriate file naming convention, rather than by separating data files into subfolders. The location of your data folder is not so important, but you must know the path name for when you come to load in your raw data.
 
 ![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/img/data_files_kirby_example.png)
 
