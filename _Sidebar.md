@@ -16,6 +16,7 @@
 * [Parameter estimation options][parameter_estimation]
 
 **Discussion**
+* [Psychometric link function][link_function]
 * [Hyperpriors / parameter pooling][shrinkage]
 * [Level of parameter pooling][level_of_pooling]
 * [Hypothesis testing][hypothesisTesting]
@@ -36,5 +37,5 @@
 [models]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Models
 [shrinkage]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Hyper-priors-and-shrinkage
 [hypothesisTesting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Hypothesis-Testing
-
+[link_function]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Psychometric-link-function
 [overview_of_code]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Overview-of-the-code
