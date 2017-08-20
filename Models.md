@@ -1,3 +1,14 @@
+# Summary of discount functions available
+|  Discount function    | Equation | Model suffix | Main parameters |
+| :---         |     :---:             |         :---:  |  :---:  |
+| Exponential  |  `exp(-k*D)`  | `*Exp1`  | `k` |
+| Hyperbolic  |  `1/(1+k*D)`  | `*LogK`  | `logk` |
+| Hyperbolic (with magnitude effect)  |  `1/(1+[exp(m*log(reward)+c)]*D)`  | `*ME`  | `m, c` |
+| Hyperboloid  |  `1/[(1+kD)^S]`  | `*Hyperboloid`  | `logk, S` |
+| Beta Delta  |  `beta*delta^D`  | `*BetaDelta`  | `beta, delta` |
+
+# Detailed information on discount functions
+
 Note that `Separate`, `Mixed` and `Hierarchical` refers to the level of parameter pooling (hierarchical inference). See the page [Decide on level of parameter pooling](https://github.com/drbenvincent/delay-discounting-analysis/wiki/Decide-on-level-of-hierarchical-inference) for more information on this.
 
 ## Exponential discounting
@@ -32,9 +43,9 @@ Hyperboloid discounting, of the form `1/[(1+kD)^S]`. This is equivalent to expon
 
 |  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
 | :---         |     :---:             |         :---:  |  :---:  |
-| `ModelSeparateHyperboloid `  |  -  | `logk`, `S`, `alpha`, `epsilon`  | - |
-| `ModelMixedHyperboloid `  |  -  | `logk `, `S`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
-| `ModelHierarchicalHyperboloid `  |  -  | `logk `, `S`, `alpha`, `epsilon`  | `logk `, `S`, `alpha`, `epsilon`|
+| `ModelSeparateHyperboloid`  |  -  | `logk`, `S`, `alpha`, `epsilon`  | - |
+| `ModelMixedHyperboloid`  |  -  | `logk `, `S`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
+| `ModelHierarchicalHyperboloid`  |  -  | `logk `, `S`, `alpha`, `epsilon`  | `logk `, `S`, `alpha`, `epsilon`|
 
 ## Beta-Delta
 The discount factor is `beta*delta^D`, see (Laibson, 1997). 
