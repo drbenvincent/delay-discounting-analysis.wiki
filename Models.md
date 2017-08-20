@@ -3,9 +3,11 @@
 | :---         |     :---:             |         :---:  |  :---:  |
 | Exponential  |  `exp(-k*D)`  | `*Exp1`  | `k` |
 | Hyperbolic  |  `1/(1+k*D)`  | `*LogK`  | `logk` |
-| Hyperbolic (with magnitude effect)  |  `1/(1+[exp(m*log(reward)+c)]*D)`  | `*ME`  | `m, c` |
-| Hyperboloid  |  `1/[(1+kD)^S]`  | `*Hyperboloid`  | `logk, S` |
+| Hyperbolic (with magnitude effect)  |  `1/(1+[exp(m*log(R)+c)]*D)`  | `*ME`  | `m, c` |
+| Hyperboloid  |  `1/[(1+k*D)^S]`  | `*Hyperboloid`  | `logk, S` |
 | Beta Delta  |  `beta*delta^D`  | `*BetaDelta`  | `beta, delta` |
+
+In the equations, `D` = delay, and `R` = reward.
 
 # Detailed information on discount functions
 
