@@ -2,7 +2,7 @@
 
 The toolbox currently uses a psychometric link function that converts present subjective values of each offer, to a response probability.
 
-This psychometric function:
+This psychometric function
 
     P(choose delayed) = epsilon + (1-2*epsilon) * Phi((VB-VA)/alpha)
 
