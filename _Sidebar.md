@@ -10,6 +10,7 @@
 * [Conduct inference][analysing_own_data]
 * [Checking the inference][checking_inference]
 * [Plot things][plot_things]
+* [Export figures][figure_exporting]
 * [Data vetting][data_vetting]
 
 **Reference**
@@ -34,7 +35,7 @@
 [checking_inference]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Checking-the-inference
 [changing_priors]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Changing-the-priors
 [plot_things]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Plot-things
-
+[figure_exporting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Export-figures
 [level_of_pooling]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Decide-on-level-of-hierarchical-inference
 
 [models]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Models
