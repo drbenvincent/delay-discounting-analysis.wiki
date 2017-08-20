@@ -20,6 +20,7 @@
 * [Hyperpriors / parameter pooling][shrinkage]
 * [Level of parameter pooling][level_of_pooling]
 * [Hypothesis testing][hypothesisTesting]
+* [STAN][stan]
 
 [home]: https://github.com/drbenvincent/delay-discounting-analysis/wiki
 
@@ -39,3 +40,5 @@
 [hypothesisTesting]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Hypothesis-Testing
 [link_function]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Psychometric-link-function
 [overview_of_code]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/Overview-of-the-code
+
+[stan]: https://github.com/drbenvincent/delay-discounting-analysis/wiki/STAN-(experimental)
