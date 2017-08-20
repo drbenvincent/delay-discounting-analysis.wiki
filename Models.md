@@ -21,6 +21,12 @@ Note that `Separate`, `Mixed` and `Hierarchical` refers to the level of paramete
 | `ModelMixedME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | `alpha`, `epsilon` |
 | `ModelHierarchicalME`  |  -  | `m`, `c`, `alpha`, `epsilon`  | `m`, `c`, `alpha`, `epsilon` (model focussed upon in the paper) |
 
+### Prior over slope of the magnitude effect
+The prior over `m` was well thought out and is described in depth in the Appendix of the paper. So there should be little need to change this, aside from perhaps if you were investigating a specific sub-population of people who deviated from the general population in some way. Of course, as we get more information about the magnitude effect, the prior over `m` could be updated to reflect this increased knowledge.
+
+### Prior over the intercept of the magnitude effect
+The prior over `c` was kept very uninformative, on the basis that it reflects a scaling up or down of discount rates. This can vary a lot between participants, and of course the intercept will change depending upon the unit of reward, is it £, €, or $, or even in number of chocolates? Therefore people may well want to provide a bit more of an informative prior over the intercepts which is appropriate for your research context.
+
 ## Hyperboloid
 Hyperboloid discounting, of the form `1/[(1+kD)^S]`. This is equivalent to exponential discounting of subjective time (according to Webber's Law).
 
