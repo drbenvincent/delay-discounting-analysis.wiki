@@ -1,12 +1,6 @@
 ## Which priors might you want to change?
 The paper discusses the priors of the model. 
 
-### Prior over slope of the magnitude effect
-The prior over `m` was well thought out and is described in depth in the Appendix of the paper. So there should be little need to change this, aside from perhaps if you were investigating a specific sub-population of people who deviated from the general population in some way. Of course, as we get more information about the magnitude effect, the prior over `m` could be updated to reflect this increased knowledge.
-
-### Prior over the intercept of the magnitude effect
-The prior over `c` was kept very uninformative, on the basis that it reflects a scaling up or down of discount rates. This can vary a lot between participants, and of course the intercept will change depending upon the unit of reward, is it £, €, or $, or even in number of chocolates? Therefore people may well want to provide a bit more of an informative prior over the intercepts which is appropriate for your research context.
-
 ### Priors over error rate (`epsilon`) and comparison acuity (`alpha`)
 It is most likely that priors over `epsilon` and `alpha` need to be updated, in comparison to what was presented in the paper. These worked very well for the dataset included in the paper. However, because the psychometric function was a new proposal to capture errors or deviation from the model, there was little previous basis to choose the priors.
 
