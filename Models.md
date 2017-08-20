@@ -50,6 +50,8 @@ Hyperboloid discounting, of the form `1/[(1+kD)^S]`. This is equivalent to expon
 ## Beta-Delta
 The discount factor is `beta*delta^D`, see (Laibson, 1997). 
 
+**I _highly_ recommend updating the priors for this discount function.**
+
 |  Model name    | Fixed Effects | Random Effects (by-participant) | Hyper-priors (thus shrinkage to group mean) |
 | :---         |     :---:             |         :---:  |  :---:  |
 | `ModelSeparateBetaDelta`  |  -  | `beta`, `delta`, `alpha`, `epsilon`  | - |
