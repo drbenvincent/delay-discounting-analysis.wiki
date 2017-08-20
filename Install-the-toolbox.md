@@ -2,7 +2,7 @@
 
 Before analysing your own data, you must follow the steps here to make sure that everything is installed and working properly. Installation is pretty simple. The main steps are:
 
-1. Install [JAGS (Just Another Gibbs Sampler)](http://mcmc-jags.sourceforge.net) and/or [STAN](http://mc-stan.org). STAN setup requires more attention.
+1. Install [JAGS (Just Another Gibbs Sampler)](http://mcmc-jags.sourceforge.net).
 2. Install [git](https://git-scm.com) if you do not already have it installed.
 3. Download the `delay-discounting-analysis` Matlab toolbox code.
 
@@ -18,14 +18,6 @@ You will need to install [JAGS (Just Another Gibbs Sampler)](http://mcmc-jags.so
 **Possible PC-based error:** If you get an error along the lines of `jags not being a recognised command` then it might be worth following the advice below (provided by Sathya Narayana Sharma) before taking this up with the [JAGS forum](https://sourceforge.net/projects/mcmc-jags/)
 
 > Go to Control Panel> System and Security> System. Select Advanced System Settings from the left panel. On the 'Advanced' tab, click Environment Variables. Under System Variables, select 'Path' and click Edit. Add the path to JAGS in the Variable Value (eg. C:\Program Files\JAGS\JAGS-4.2.0\x64\bin). Do this after putting a semicolon to separate this path from the last path existing in that section.
-
-## STAN
-In order to use [STAN](http://mc-stan.org) to conduct inference, it is necessary to do a bit of installation. 
-- [MatlabStan](https://github.com/brian-lau/MatlabStan) - this is automatically installed by the toolbox.
-- [MatlabProcessManager](https://github.com/brian-lau/MatlabProcessManager/) - this is automatically installed by the toolbox.
-- [CmdStan](http://mc-stan.org/interfaces/cmdstan.html) - you will need to download AND build this. Don't forget the second step. It's detailed in the manual, but I missed it the first time.
-
-**You will also need to locate the file `stan_home.m` (in the `matlabStan` package) and set the path in that file to the location that you placed CmdStan.**
 
 ## git
 In order for this `delay-discounting-analysis` toolbox to install other github repositories it relies upon, then we need to have [git](https://git-scm.com) installed. Please follow the instructions on this site, but it is doable both by command line instructions or nice auto installer just like any other app.
