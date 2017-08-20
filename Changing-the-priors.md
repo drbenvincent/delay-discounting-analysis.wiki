@@ -1,18 +1,3 @@
-## Which priors might you want to change?
-The paper discusses the priors of the model. 
-
-### Priors over error rate (`epsilon`) and comparison acuity (`alpha`)
-It is most likely that priors over `epsilon` and `alpha` need to be updated, in comparison to what was presented in the paper. These worked very well for the dataset included in the paper. However, because the psychometric function was a new proposal to capture errors or deviation from the model, there was little previous basis to choose the priors.
-
-After having analysed a number of other more complex and noisy datasets, MCMC chain convergence is most common with the `epsilon` and `alpha` parameters.
-
-**I am currently working on updated suggestions for priors for `epsilon` and `alpha` that lead to more robust chain convergence across different datasets.** In the mean time, I have provided some additional figures (which are automatically produced and saved) in order to give a bit of insight into the priors and posteriors for these parameters and hyper-parameters.
-
-![](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/img/hierarchicalME-methodspaper-kirby27-PsychometricParams.png)
-
-Priors are shown in light gray, although they are not always visible because they are non-informative and thus very broad. Posteriors are shown in dark gray, or in coloured lines for different participants
-
-## How to change priors
 If you need to do this, this can be done in the JAGS model description [/ddToolbox/jagsModels/hierarchicalME.txt](https://github.com/drbenvincent/delay-discounting-analysis/blob/master/ddToolbox/models/hierarchicalME.txt). The pertinent information is in the following lines
 
 ```
